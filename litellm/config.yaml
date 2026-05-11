@@ -1,0 +1,7 @@
+model_list:
+  - model_name: claude-3-5-sonnet-20241022  
+    litellm_params:
+      model: "nvidia_nim/moonshotai/kimi-k2-instruct" 
+      api_key: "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" 
+      api_base: "https://integrate.api.nvidia.com/v1"
+      drop_params: true

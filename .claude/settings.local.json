@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pip install -q openpyxl pyinstaller)",
+      "Bash(python -m PyInstaller --onefile --windowed --name=\"Excel文件夹生成工具\" main.py)",
+      "WebSearch",
+      "Bash(git *)"
+    ]
+  }
+}
